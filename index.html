@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HIGH HEELS GROUP — Кропивницький | Ліза</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Oswald:wght@500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <main class="container">
+    <!-- Головна картка з інформацією -->
+    <section class="card header-card">
+      <div class="top-accent"></div>
+      <h1 class="main-title">HIGH HEELS GROUP</h1>
+      <p class="subtitle">КРОПИВНИЦЬКИЙ • LIZA</p>
+
+      <div class="info-block">
+        <p class="lead-text">
+          Я повертаюсь на певний період. Тому відкриваю групу, не на постійній основі. 
+          <strong>Новий набір буде кожного місяця.</strong>
+        </p>
+
+        <ul class="details-list">
+          <li><strong>Розклад:</strong> вівторок / четвер — 19:00</li>
+          <li><strong>Рівень:</strong> початковий + , середній !!! 🙂🙂🙂🙂</li>
+          <li><strong>Адреса:</strong> вул. Преображенська, 5</li>
+        </ul>
+
+        <div class="highlight-box">
+          <p>⚡ <strong>У студії світло є завжди.</strong> Навіть під час відключень.</p>
+          <p>⚠️ <strong>Пропусків немає:</strong> якщо відсутні на тренуванні — воно згорає.</p>
+        </div>
+      </div>
+
+      <div class="required-note">
+        <span>*</span> Обов’язкові поля для заповнення
+      </div>
+    </section>
+
+    <!-- Форма реєстрації -->
+    <form id="registrationForm" novalidate>
+      
+      <!-- Питання 1: Ім'я та Прізвище -->
+      <section class="card question-card" id="card-name">
+        <label for="fullName" class="question-title">
+          Ім'я, Прізвище <span class="asterisk">*</span>
+        </label>
+        <input 
+          type="text" 
+          id="fullName" 
+          name="fullName" 
+          class="text-input" 
+          placeholder="Ваша відповідь" 
+          required
+        >
+        <p class="error-msg">Будь ласка, введіть ваше ім'я та прізвище</p>
+      </section>
+
+      <!-- Питання 2: Вибір абонемента -->
+      <section class="card question-card" id="card-plan">
+        <div class="question-title">
+          Оберіть абонемент <span class="asterisk">*</span>
+        </div>
+        <div class="radio-group">
+          <label class="radio-option">
+            <input type="radio" name="subscription" value="Разове тренування — 300 грн" required>
+            <span class="custom-radio"></span>
+            <span class="option-text">Разове тренування — <strong>300 грн</strong></span>
+          </label>
+
+          <label class="radio-option">
+            <input type="radio" name="subscription" value="6 тренувань — 1500 грн">
+            <span class="custom-radio"></span>
+            <span class="option-text">6 тренувань — <strong>1500 грн</strong></span>
+          </label>
+
+          <label class="radio-option">
+            <input type="radio" name="subscription" value="8 тренувань — 2000 грн">
+            <span class="custom-radio"></span>
+            <span class="option-text">8 тренувань — <strong>2000 грн</strong></span>
+          </label>
+        </div>
+        <p class="error-msg">Будь ласка, оберіть варіант абонемента</p>
+      </section>
+
+      <!-- Питання 3: Instagram -->
+      <section class="card question-card" id="card-insta">
+        <label for="instagram" class="question-title">
+          Ваш Instagram <span class="asterisk">*</span>
+        </label>
+        <input 
+          type="text" 
+          id="instagram" 
+          name="instagram" 
+          class="text-input" 
+          placeholder="@ваш_нік" 
+          required
+        >
+        <p class="error-msg">Вкажіть нік в Instagram для зворотного зв'язку</p>
+      </section>
+
+      <!-- Інформаційний блок про оплату -->
+      <section class="card payment-card">
+        <h2 class="payment-heading">Умови бронювання та оплата</h2>
+        
+        <div class="prices-summary">
+          <p>Разове — <strong>300 грн</strong></p>
+          <p>6 тренувань — <strong>1500 грн</strong></p>
+          <p>8 тренувань — <strong>2000 грн</strong></p>
+        </div>
+
+        <div class="warning-rules">
+          <p><strong>Реєстрація та оплата є обов’язковими — тільки після цього за вами закріплюється місце.</strong></p>
+        </div>
+
+        <div class="card-details-box">
+          <span class="recipient-label">Номер картки для оплати (Ліза):</span>
+          <div class="card-number-row">
+            <span id="cardNumber" class="card-number">5355 2800 6257 9949</span>
+            <button type="button" id="copyCardBtn" class="copy-btn">Копіювати</button>
+          </div>
+          <span id="copyStatus" class="copy-status">Номер картки скопійовано!</span>
+        </div>
+
+        <p class="payment-instruction">
+          Для успішної реєстрації здійсніть оплату за обраний абонемент. Після здійснення платежу, будь ласка, надішліть скріншот квитанції та ваші дані мені в Direct в Instagram:
+        </p>
+
+        <p class="insta-handle">
+          <a href="https://www.instagram.com/liza_nosenko_?jplx=MTc3bXJpZW1yOGZsMw%3D%3D&utm_source=qr" target="_blank" rel="noopener noreferrer">
+            @liza_nosenko_
+          </a> — INSTAGRAM
+        </p>
+      </section>
+
+      <!-- Кнопки дії -->
+      <div class="form-actions">
+        <button type="submit" class="btn-submit">Зареєструватися</button>
+        <button type="button" id="clearFormBtn" class="btn-clear">Очистити форму</button>
+      </div>
+    </form>
+
+    <!-- Модальне вікно після заповнення форми -->
+    <div id="successModal" class="modal hidden">
+      <div class="modal-content">
+        <div class="top-accent"></div>
+        <h3>Заявку сформовано! 🩷</h3>
+        <p class="modal-desc">
+          Дані вашої реєстрації вже <strong>скопійовано в буфер обміну</strong>. 
+          Натисніть кнопку нижче, щоб перейти в Instagram, вставити повідомлення та прикріпити скріншот оплати:
+        </p>
+        
+        <pre id="summaryPreview" class="summary-box"></pre>
+
+        <a id="openInstaBtn" href="https://www.instagram.com/liza_nosenko_?jplx=MTc3bXJpZW1yOGZsMw%3D%3D&utm_source=qr" target="_blank" rel="noopener noreferrer" class="btn-submit modal-btn">
+          Надіслати скрін у Direct
+        </a>
+        <button type="button" id="closeModalBtn" class="btn-clear modal-close">Закрити</button>
+      </div>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
